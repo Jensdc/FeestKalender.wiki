@@ -1,7 +1,7 @@
 # Event -> search
 
  $request = new FacebookRequest($session, 'GET', '/search?q=Gent&type=event&fields=id,name&since=1426546837&until=1427752837');
-> 
+
 `Array`
 `(`
     `[data] => Array`

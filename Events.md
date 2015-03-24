@@ -1,6 +1,8 @@
 # Event -> search
 
  $request = new FacebookRequest($session, 'GET', '/search?q=Gent&type=event&fields=id,name&since=1426546837&until=1427752837');
+
+<pre>
 Array
 (
     [data] => Array
@@ -18,10 +20,12 @@ Array
                     [name] => Okupa Praça Gentilândia - Bikescola + Slackline + AcroYoga + PicNic Coletivo + Contação de Historia + Rapp + Parkour + Feira + Oficinas
                     [start_time] => 2015-03-29T15:00:00-0300
                 )
+
+</pre>
 >
 # Event -> Attending
 $requestAttending = new FacebookRequest($session, 'GET', '/' . $eventID . '/attending' );
-
+<pre>
 Array
 (
     [data] => Array
@@ -39,12 +43,13 @@ Array
                     [rsvp_status] => attending
                     [id] => 1391053227880828
                 )
-
+</pre>
 
 # Event -> Details
 
  $requestPrivacy = new FacebookRequest($session, 'GET', '/' . $eventID);
 
+<pre>
 Array
 (
     [description] => Dreams Facebook Friends Offer!!!
@@ -121,3 +126,4 @@ Dreams Gentlemen's Club
 
     [id] => 453651654765741
 )
+</pre>

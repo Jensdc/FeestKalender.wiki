@@ -1,7 +1,7 @@
 # Event -> search
 
  $request = new FacebookRequest($session, 'GET', '/search?q=Gent&type=event&fields=id,name&since=1426546837&until=1427752837');
-
+> 
 `Array`
 `(`
     `[data] => Array`
@@ -19,7 +19,7 @@
                     `[name] => Okupa Praça Gentilândia - Bikescola + Slackline + AcroYoga + PicNic Coletivo + Contação de Historia + Rapp + Parkour + Feira + Oficinas`
                     `[start_time] => 2015-03-29T15:00:00-0300`
                 `)`
-
+>
 # Event -> Attending
 $requestAttending = new FacebookRequest($session, 'GET', '/' . $eventID . '/attending' );
 

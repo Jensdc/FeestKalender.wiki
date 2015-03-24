@@ -37,12 +37,6 @@ Array
                     [id] => 1380125858977872
                 )
 
-            [1] => stdClass Object
-                (
-                    [name] => Eliabe StreetPunk
-                    [rsvp_status] => attending
-                    [id] => 1391053227880828
-                )
 </pre>
 
 # Event -> Details
